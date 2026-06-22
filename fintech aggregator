@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "initial fintech aggregator"
+git branch -M main
+git remote add origin https://github.com/DakiriHarakiri/DakiriHarakiri.git
+git push -u origin main
